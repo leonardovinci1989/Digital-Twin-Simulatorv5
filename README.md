@@ -1,0 +1,1 @@
+v5 with aggressive discount uplift, centered chart, value labels, tighter help spacing.
